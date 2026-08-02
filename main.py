@@ -57,7 +57,7 @@ def rbtn(text, style=None):
 # ============================================================
 
 # ==================== CONFIG ====================
-TELEGRAM_TOKEN = "8773375675:AAHH221lLrYgvm1WW2z8fuRGD2PMG1Vf1OY"
+TELEGRAM_TOKEN = "8708484164:AAEZrzgTHuS0YqCDBHIDqt_j3mBy1j_1GuQ"
 ADMIN_ID = 7787612625
 
 API_BASE_URL = "https://api.2oo9.cloud/MXS47FLFX0U/tnevs/@public/api"
